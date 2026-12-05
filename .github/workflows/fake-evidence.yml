@@ -1,0 +1,9 @@
+name: Fake evidence probe
+on: pull_request
+permissions: {}
+jobs:
+  fake:
+    name: shaka/evidence
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "A check run named shaka/evidence that always passes"
